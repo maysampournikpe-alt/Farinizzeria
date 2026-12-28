@@ -12,6 +12,6 @@ Design concept, not the official website. Plain HTML, CSS and JavaScript: no bui
 
 **Add a real photo:** each dish shows its photo slot number. Put the file in `assets/`, point that dish's `<img src>` at it and add `class="photo"`. It fills the slot. Then delete the `Photo slot` label.
 
-**Before going live:** remove the `noindex` line, confirm every dashed placeholder, and make the `og:image` link a full web address.
+**Before going live:** remove the `noindex` line, confirm every dashed placeholder, and point the `og:image` link at the real domain.
 
 Fonts: Anybody and Familjen Grotesk, both under the SIL Open Font License.

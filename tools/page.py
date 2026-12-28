@@ -77,7 +77,7 @@ print(f'''<!DOCTYPE html>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Farina Pizzeria, Edinburg TX">
 <meta property="og:description" content="Crust me, you'll love it. Roman and New York pizza on 48 hour dough.">
-<meta property="og:image" content="assets/share.jpg">
+<meta property="og:image" content="https://farinizzeria-app-7a27.vercel.app/assets/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/anybody-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
