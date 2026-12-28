@@ -198,7 +198,7 @@ footer{background:var(--red);color:var(--cream);overflow:clip;padding-bottom:96p
 @media(max-height:700px) and (max-width:899px){.motion .recipe h2{font-size:26px}.motion .recipe ol{font-size:19px}.motion .stops li{font-size:15px}}
 @media(max-width:899px){.motion .recipe .btn{min-height:48px;padding:0 18px;font-size:15px}}
 @media(max-width:374px){.top{gap:10px}.top .status{font-size:14px;gap:7px}.motion .recipe .btn{display:none}}
-@media(min-width:1180px){.top nav{display:flex;white-space:nowrap}}
+@media(min-width:1340px){.top nav{display:flex;white-space:nowrap}}
 @media(min-width:900px){
   .dock{display:none}
   footer{padding-bottom:34px}
